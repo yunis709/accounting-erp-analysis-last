@@ -255,7 +255,7 @@ dotnet run
 ---
 
 <p align="center">
-  Made with ❤️ for Retail Excellence
+  Made with ENG : YUNIS ALAFEEF
 </p>
 
 <p align="center">
